@@ -1,0 +1,16 @@
+# --- Web dashboard ---
+streamlit>=1.45
+plotly>=5.20
+pandas>=2.0
+
+# --- Data ingestion (reading files) ---
+pypdf>=4.0          # PDF files
+python-docx>=1.1    # Word (.docx) files
+
+# --- Embeddings + Vector DB ---
+fastembed>=0.4      # free, local embedding models (made by the Qdrant team, no GPU needed)
+qdrant-client>=1.12 # Qdrant vector database (runs locally inside Python, no Docker needed)
+
+# --- LLM calls + config ---
+requests>=2.31
+python-dotenv>=1.0
